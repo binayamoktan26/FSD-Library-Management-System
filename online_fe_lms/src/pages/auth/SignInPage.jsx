@@ -4,12 +4,25 @@ import Card from "react-bootstrap/Card";
 import Form from "react-bootstrap/Form";
 import { CustomInput } from "../../components/customInput/CustomInput.jsx";
 import useForm from "../../hooks/useForm.js";
+import { signInNewUserApi } from "../../services/authAPI.js";
 const initialState = {};
 const SignInPage = () => {
   const { form, handleOnChange } = useForm(initialState);
-  const handleOnSubmit = (e) => {
+  const handleOnSubmit = async (e) => {
     e.preventDefault();
     console.log(form);
+    if (form.email && form.password) {
+      const { payload } = await signInNewUserApi(form);
+      console.log(payload);
+      sessionStorage.setItem("accessJWT", payload.accessJWT);
+      localStorage.setItem("refreshJWT", payload.refreshJWT);
+      // get user and redirect to dashboard
+      sessionStorage.setItem("accessJWT", payload.accessJWT.token);
+
+      localStorage.setItem("refreshJWT", payload.refreshJWT);
+    } else {
+      alert("Please fill all the fields");
+    }
   };
   return (
     <div className="sign-page d-flex justify-content-center align-items-center">

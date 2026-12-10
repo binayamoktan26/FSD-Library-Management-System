@@ -47,3 +47,7 @@ Content-Type: application/json
   "password":"abunnyA!12345678"
 }
 
+### get user profile
+GET  {{rootUrl}}/api/v1/users/profile
+
+

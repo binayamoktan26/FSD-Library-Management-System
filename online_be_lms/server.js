@@ -18,8 +18,10 @@ app.use(express.json()); // it help to receive all the data send from the fronte
 import authRoutes from "./src/routes/authRoute.js";
 import { errorHandler } from "./src/middleware/errorHandler.js";
 import { responseClient } from "./src/middleware/responseClient.js";
+import userRoute from "./src/routes/userRoute.js";
 
 app.use("/api/v1/auth", authRoutes);
+app.use("/api/v1/users", userRoute);
 //error handler
 app.use(errorHandler);
 // server status
