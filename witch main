@@ -1,0 +1,42 @@
+* [33m1fa08b4[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m Merge feature login and update local changes
+[31m|[m * [33m2417797[m[33m ([m[1;31morigin/feature/login[m[33m, [m[1;32mfeature/login[m[33m)[m create user api
+[31m|[m * [33m9525a5a[m login api fetch
+[31m|[m * [33m5aeea80[m login ui
+[31m|[m * [33m53b6fa8[m jwt created
+[31m|[m * [33m6f3f71b[m logIn api complete
+[31m|[m * [33m7c19df1[m login api
+[31m|[m[31m/[m  
+* [33mbd5b06d[m joi code refactor finished
+* [33m93313ed[m joi code refactor restarted
+* [33m8817d03[m server side validation with joi
+* [33m7b60c02[m intergrating uer activation page
+* [33m5820c21[m  finished
+* [33mfd91a49[m activate ap
+* [33md2d7531[m user activation API
+* [33mfc827b5[m user activation page done
+* [33m4bb06f1[m user activation
+* [33mc8d85e9[m integrating signup page with API
+* [33m91be795[m strong password with regex
+* [33md027ff8[m check password
+* [33me193334[m connect axios
+* [33m09675cf[m creating custom hook-useForm
+* [33m0ccfd03[m   form input field
+* [33mf34de5a[m signUP form
+* [33m5c3b817[m sending email with unique link
+* [33m2749261[m creating session collection
+* [33m377fabc[m centralized client response
+* [33mbd7cc5f[m global error handler
+* [33m2f87123[m finished storing data
+* [33m76f3198[m storing user in database
+* [33m0eee8c6[m creating schema and model
+* [33m07f2fe7[m creating auth API endPoint
+* [33m341f7b2[m  db config
+* [33m29be351[m database configuration
+* [33mf0ca567[m basic server setup of Backend
+* [33me607950[m private page route
+* [33m1b866ba[m  User Layout
+* [33ma68c9b3[m basic layout complete
+* [33m900f3bd[m Default layout
+* [33me23467d[m layout
+* [33mfaa7bca[m folder structure
+* [33ma2671ac[m frontend project setup
